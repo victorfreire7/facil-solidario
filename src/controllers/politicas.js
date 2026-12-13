@@ -1,5 +1,5 @@
 function index (req, res){
-    res.json('termos-de-politica');
+    res.render('politicas', { user: req.session.user });
 }
 
 module.exports = { index };

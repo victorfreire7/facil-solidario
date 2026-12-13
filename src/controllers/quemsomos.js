@@ -1,5 +1,5 @@
 function index (req, res){
-    res.json('quem-somos');
+    res.render('quemsomos', { user: req.session.user });
 }
 
 module.exports = { index };
