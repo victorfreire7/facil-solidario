@@ -5,7 +5,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npx nodemon server.js",
-    "deploy": "git restore . | git pull origin main | sudo systemctl restart nginx"
+    "deploy": "git pull origin main && npm ci --omit=dev"
   },
   "keywords": [],
   "author": "victorfreire7",
