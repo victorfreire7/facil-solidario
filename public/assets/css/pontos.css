@@ -7,13 +7,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
 }
 
 .container1 div{
     width: 90vw;
     height: 80vh;
-    background-image: url(../img/img-etec.svg);
+    background-image: url(../img/etecABH.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -90,8 +89,14 @@
     object-fit: contain;
     object-position: center;
 }
- 
 
+.section-for-patner .etec-logo{
+    width: 11vw;
+    height: 13vw;
+    object-fit: contain;
+    object-position: center;
+}
+ 
 .container3{
     width: 100vw;
     height: 90vh;
@@ -115,7 +120,6 @@ div.maps-api{
     align-items: center;
     justify-content: center;
 }
-
 
 @media screen and (max-width:800px) {
    

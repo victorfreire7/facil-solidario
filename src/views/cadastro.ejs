@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="assets/css/index.css">
     <link rel="stylesheet" href="assets/css/cadastro.css">
     <link rel="shortcut icon" href="./assets/img/LOGO-BRANCA.svg">
+    <link rel="stylesheet" href="/assets/css/accessibility-plugin.css">
     <style>
         body{
             background-image: url(assets/img/bg-cadastro-login.png);
@@ -17,7 +18,10 @@
     </style>
 </head>
 <body>
+    <%-include('./includes/messages')%>
+    
     <main>
+
         <section class="text-for-cadastros">
             <span>Criar conta</span>
             <p>Faça parte da nossa causa,
@@ -47,5 +51,7 @@
 
         </section>
     </main>
+    
+    <script src="/assets/js/accessibility-plugin.js"></script>
 </body>
 </html>

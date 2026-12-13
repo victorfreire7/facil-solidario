@@ -5,12 +5,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Facil Solidário</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
   <link rel="stylesheet" href="assets/css/index.css">
   <link rel="stylesheet" href="assets/css/quemsomos.css">
   <link rel="shortcut icon" href="./assets/img/LOGO-BRANCA.svg">
   <style>
     body{
       background-color: var(--amarelo-requeijao);
+    }
+
+    .photocard{
+      transition: 0.2s;
+    }
+
+    .photocard:hover{
+      transform:scale(1.1);
+      transition: 0.2s;
     }
   </style>
 </head>
@@ -22,20 +32,22 @@
   <main>
 
     <div class="space"></div>
-    <div class="container-carrossel">
-      <div class="vacuo">
-        <div class="carrossel">
-          <img src="assets/img/carrosel-img-1.jpg" class="carrossel-img" alt="carrossel-img-1">
-          <img src="assets/img/carrossel-img-2.jpg" class="carrossel-img" alt="carrossel-img-2">
-          <img src="assets/img/carrossel-img-3.jpg" class="carrossel-img" alt="carrossel-img-3">
-        </div>
-        <!-- Índice -->
-        <div class="indice">
-          <span class="dot" data-index="1"></span>
-          <span class="dot" data-index="2"></span>
-          <span class="dot" data-index="3"></span>
+    <div class="carrossel-container">
+      
+      <div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item  active">
+            <img class="d-block w-100" src="assets/img/carrossel-img-1.svg" alt="First slide">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="assets/img/carrossel-img-2.svg" alt="Second slide">
+          </div>
+          <div class="carousel-item">
+            <img class="d-block w-100" src="assets/img/carrossel-img-3.svg" alt="Third slide">
+          </div>
         </div>
       </div>
+
     </div>
 
 
@@ -43,17 +55,14 @@
       <section class="section-for-text">
         <div class="text">
           <span>Iniciativa do Projeto Fácil Solidário</span>
-          <p>Dados divulgados pelo IBGE apontam que, em 2023, cerca de 27,6% de brasileiros conviveram com algum grau de
-            insegurança alimentar. Entratanto, acreditamos que a solidariedade seja o pontapé inicial para mudar a
-            realidade dessas pessoas.</p>
           <br>
-          <p>Partindo desse ponto de vista, o projeto tem o objetivo de construir uma ponte entre os doadores e os lares
-            brasileiros de forma efetivamente prática e segura, prezando pela confidencialidade dos dados de nossos
-            colaboradores.</p>
+          <p>Dados divulgados pelo IBGE apontam que, em 2023, cerca de 27,6% de brasileiros conviveram com algum grau de insegurança alimentar. Entretanto, acreditamos que a solidariedade seja o pontapé inicial para mudar a realidade dessas pessoas.</p>
+          <p>Partindo desse ponto de vista, o projeto tem o objetivo de construir uma ponte entre os doadores e os lares brasileiros de forma efetivamente prática e segura, prezando pela confidencialidade dos dados de nossos colaboradores.</p>
+          <p>A iniciativa do Fácil Solidário nasceu com o propósito de ajudar as pessoas mais necessitadas, facilitando o acesso à doação de alimentos por meio de uma plataforma digital simples e acessível. Além de promover a solidariedade, também garantimos a segurança digital e a proteção das informações de todos os doadores, assegurando que cada gesto de generosidade seja realizado com confiança e transparência.</p>
         </div>
       </section>
       <section class="section-for-image">
-          <img src="assets/img/guri-c-tigela.jpg" alt="guri_c_tigela">
+          <img src="assets/img/4.png" alt=" imagem de doação">
       </section>
     </div>
 
@@ -93,61 +102,67 @@
       </section>
 
       <section class="section-photocards">
-
-        <div class="photocard">
-          <img src="/assets/img/isabella.png" alt="Isabella Cardoso" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Isabella Cardoso</h3>
-            <p class="descricaoequipe">Programadora Front End, Rockeira e viciada em gatos e tals e tals e tals e tals e
-              tals e tals e tals e tals e tals e tals</p>
+        <a href="https://github.com/isacardosods" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/isabella.png" alt="Isabella Cardoso" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Isabella Cardoso</h3>
+              <p class="descricaoequipe">Me chamo Isabella Cardoso dos Santos, tenho 17 anos e sou fascinada por música, games e tecnologia! Se este projeto chegar até você e se tornar útil, estarei grata!</p>
+            </div>
           </div>
-        </div>
+        </a>
 
-        <div class="photocard">
-          <img src="/assets/img/marcus.png" alt="Marcus Alberes" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Marcus Alberes</h3>
-            <p class="descricaoequipe">Escuta kamaitachi é mulherengo tem gatos lindos, além de ser um etc etc etc etc
-              etc e tals tals tals tals tals</p>
+        <a href="https://github.com/MarcusBar" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/marcus.jpeg" alt="Marcus Alberes" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Marcus Alberes</h3>
+              <p class="descricaoequipe">Fico feliz que tenha interesse em conhecer os criadores desse projeto! Eu amo música brasileira, gosto de programar em java e espero que o nosso site consiga ajudar aqueles que mais precisam!</p>
+            </div>
           </div>
-        </div>
+          </a>
 
-        <div class="photocard">
-          <img src="/assets/img/mariana.png" alt="Mariana Mota" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Mariana Mota</h3>
-            <p class="descricaoequipe">é empresaria ficou viciada em pokemon go gosta de design e etc etc etc etc etc
-              etc etc etc etc etc etc etc etc</p>
+        <a href="https://github.com/10121974" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/mariana.jpeg" alt="Mariana Mota" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Mariana Mota</h3>
+              <p class="descricaoequipe">Olá, Meu nome é Mariana e atualmente estudo informática na Etec ABH. Paralelamente aos estudos, gosto de trabalhar com áreas criativas, como o artesanato e design.</p>
+            </div>
           </div>
-        </div>
+        </a>
 
-        <div class="photocard">
-          <img src="/assets/img/pietro.png" alt="Pietro Sousa" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Pietro Sousa</h3>
-            <p class="descricaoequipe">precisa trocar a foto de perfil etc etc etc etc etc etc etc etc e tals tals tals
-              tals tals tals tals tals tals</p>
+        <a href="https://github.com/pietrooliveira17" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/pietro.jpg" alt="Pietro Sousa" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Pietro Sousa</h3>
+              <p class="descricaoequipe">Apaixonado por programação, e tudo que envolve o mundo tech.
+                Pretende se profissionalizar e se tornar um
+                desenvolvedor de software</p>
+            </div>
           </div>
-        </div>
+        </a>
 
-        <div class="photocard">
-          <img src="/assets/img/ryan.png" alt="Ryan Santos" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Ryan Santos</h3>
-            <p class="descricaoequipe">Procrastinador que joga volei, profissional no css e também precisa trocar a foto
-              pq essa nao da pra ver o rosto dele e tals tals tals tals tals tals</p>
+        <a href="https://github.com/darkboat4" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/ryan.jpeg" alt="Ryan Santos" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Ryan Santos</h3>
+              <p class="descricaoequipe">Desenvolvedor front que quer ser back-end, vive no vôlei e gosta de coca-cola com pizza.</p>
+            </div>
           </div>
-        </div>
+        </a>
 
-
-        <div class="photocard">
-          <img src="/assets/img/victor.png" alt="Victor Hugo" class="image-equipe">
-          <div class="descricao">
-            <h3 class="tituloequipe">Victor Hugo</h3>
-            <p class="descricaoequipe">maior critico a tudo que nao seja node, garoto inteligente prodigio da sala
-              programador back end NODE NODE NODE NODE</p>
+        <a href="https://github.com/victorfreire7" target="_blank" style="color: black;">
+          <div class="photocard">
+            <img src="/assets/img/victor.png" alt="Victor Hugo" class="image-equipe">
+            <div class="descricao">
+              <h3 class="tituloequipe">Victor Hugo</h3>
+              <p class="descricaoequipe">Programador FullStack amante de exatas e apaixonado por tudo que envolva tecnologia! Também sou um palmeirense fanático que gosta de pedalar, tocar guitarra, treinar e ler no tempo livre.</p>
+            </div>
           </div>
-        </div>
+        </a>
       </section>
 
       <div class="pause2">
